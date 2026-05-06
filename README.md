@@ -1,3 +1,3 @@
 # seedlab-12w
 
-`seedlab-12w` is a 
+`seedlab-12w` is a standalone native 
