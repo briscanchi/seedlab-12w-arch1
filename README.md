@@ -1,3 +1,3 @@
 # seedlab-12w
 
-`seedlab-12w` is a standalone native binary that generates BIP39 12-word 
+`seedlab-12w` is a standalone native binary that generates BIP39 12-word mnemonic phrases 
