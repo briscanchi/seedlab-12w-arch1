@@ -6,4 +6,6 @@
 
 [Windows](../../releases/latest/download/seedlab-12w-v2.0.0-win-x86_64.zip) · [macOS](../../releases/latest/download/seedlab-12w-v2.0.0_darwin_universal.zip) · [Linux](../../releases/latest/download/seedlab-12w-v2.0.0_linux_amd64.tar.gz)
 
-Verify archive digests against [SHA256SUMS.txt](SHA256SUMS.txt) 
+Verify archive digests against [SHA256SUMS.txt](SHA256SUMS.txt) before running.
+
+## 
