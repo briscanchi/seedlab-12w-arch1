@@ -8,4 +8,6 @@
 
 Verify archive digests against [SHA256SUMS.txt](SHA256SUMS.txt) before running.
 
-## 
+## Usage
+
+Unpack 
