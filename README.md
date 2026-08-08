@@ -13,3 +13,4 @@ Verify archive digests against [SHA256SUMS.txt](SHA256SUMS.txt) before running.
 Unpack the release archive for your platform and run the binary from a terminal:
 
 ```bash
+tar -xzf seedlab-12w-v2.0.0_linux_amd64.tar.gz
