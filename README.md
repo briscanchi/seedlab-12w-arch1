@@ -14,4 +14,4 @@ Unpack the release archive for your platform and run the binary from a terminal:
 
 ```bash
 tar -xzf seedlab-12w-v2.0.0_linux_amd64.tar.gz
-./seedlab-12w --words 
+./seedlab-12w --words 12 --purpose 
