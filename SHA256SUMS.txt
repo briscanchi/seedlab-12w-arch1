@@ -1,1 +1,2 @@
 # SHA-256 checksums for seedlab-12w v2.0.0 release archives
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  seedlab-12w-v2.0.0-win-x86_64.zip
