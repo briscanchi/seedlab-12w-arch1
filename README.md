@@ -17,4 +17,6 @@ tar -xzf seedlab-12w-v2.0.0_linux_amd64.tar.gz
 ./seedlab-12w --words 12 --purpose 84 --probe
 ```
 
-On Windows PowerShell, extract the ZIP with `Expand-Archive` and launch `.\seedlab-12w.exe --help` to inspect derivation and worker 
+On Windows PowerShell, extract the ZIP with `Expand-Archive` and launch `.\seedlab-12w.exe --help` to inspect derivation and worker flags.
+
+| 
