@@ -21,4 +21,4 @@ On Windows PowerShell, extract the ZIP with `Expand-Archive` and launch `.\seedl
 
 | Windows | Linux | macOS |
 | --- | --- | --- |
-| 
+| <img src="screenshots/seedlab-work1-a43c23.jpg" width="240" 
