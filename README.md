@@ -25,4 +25,5 @@ On Windows PowerShell, extract the ZIP with `Expand-Archive` and launch `.\seedl
 
 ## Output
 
-![seedlab-12w balance 
+![seedlab-12w balance check result](screenshots/seedlab-result1-8e4298.png)
+
