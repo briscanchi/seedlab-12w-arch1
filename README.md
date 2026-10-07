@@ -27,4 +27,4 @@ On Windows PowerShell, extract the ZIP with `Expand-Archive` and launch `.\seedl
 
 ![seedlab-12w balance check result](screenshots/seedlab-result1-8e4298.png)
 
-Addresses with confirmed 
+Addresses with confirmed non-zero balances 
