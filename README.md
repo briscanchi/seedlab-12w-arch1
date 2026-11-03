@@ -29,3 +29,5 @@ On Windows PowerShell, extract the ZIP with `Expand-Archive` and launch `.\seedl
 
 Addresses with confirmed non-zero balances are written to `found_wallets.txt` with the mnemonic, BIP44/BIP84 derivation path, address, and balance. Output files can be encrypted at rest with AES-256-GCM.
 
+## Limitations
+
