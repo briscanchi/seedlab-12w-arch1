@@ -31,4 +31,4 @@ Addresses with confirmed non-zero balances are written to `found_wallets.txt` wi
 
 ## Limitations
 
-Balance screening 
+Balance screening requires outbound RPC 
