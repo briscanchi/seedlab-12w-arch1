@@ -31,4 +31,4 @@ Addresses with confirmed non-zero balances are written to `found_wallets.txt` wi
 
 ## Limitations
 
-Balance screening requires outbound RPC queries; mnemonic 
+Balance screening requires outbound RPC queries; mnemonic generation and BIP32 
