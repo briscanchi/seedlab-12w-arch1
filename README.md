@@ -31,4 +31,5 @@ Addresses with confirmed non-zero balances are written to `found_wallets.txt` wi
 
 ## Limitations
 
-Balance screening requires outbound RPC queries; mnemonic generation and BIP32 key derivation run strictly offline. Use only on wallets and test fixtures you own or are 
+Balance screening requires outbound RPC queries; mnemonic generation and BIP32 key derivation run strictly offline. Use only on wallets and test fixtures you own or are authorized to audit.
+
